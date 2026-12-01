@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V51QG2EE6E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V51QG2EE6E');
+</script>
 <script src="password-gate.js"></script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -624,8 +632,8 @@
   .reflection blockquote {
     font-family: var(--serif);
     font-style: italic;
-    font-size: clamp(32px, 4vw, 56px);
-    line-height: 1.2;
+    font-size: clamp(24px, 2.6vw, 38px);
+    line-height: 1.25;
     letter-spacing: -0.015em;
     color: var(--ink);
     max-width: 940px;
@@ -916,7 +924,7 @@
   <section class="project-hero">
     <div class="kicker">Mobile App · Insurance · Claimsforce · 2025/2026</div>
     <h1>Claim <em>Assessment</em>, in your pocket.</h1>
-    <p class="tagline">Giving field adjusters a mobile-first tool to assess damage on-site — capturing photos, measurements and notes in one flow, <em>even offline</em>.</p>
+    <p class="tagline">A mobile app for field adjusters to assess damage on-site. Photos, measurements and notes in one flow, <em>even offline</em>.</p>
 
     <div class="meta-grid">
       <div class="item"><label>Company</label><strong>Claimsforce</strong></div>
@@ -939,7 +947,7 @@
   <section class="overview">
     <div class="col">
       <label>The Challenge</label>
-      <p>Field adjusters assessing damage on-site relied on <em>paper forms and a separate camera</em>, then re-entered everything back at the office. Every gap between the visit and the write-up meant lost detail and a slower claim.</p>
+      <p>Field adjusters assessing damage on-site relied on <em>paper forms and a separate camera</em>, then re-entered everything back at the office. Details got lost between the visit and the write-up, and claims took longer.</p>
     </div>
     <div class="col">
       <label>My Role</label>
@@ -947,7 +955,7 @@
     </div>
     <div class="col">
       <label>Tools &amp; Methods</label>
-      <p>Figma for design and prototypes, wireframing with Procreate, Miro for flow mapping, brainstorming, benchmarking, testing, feedback gathering, design qa etc. Mixpanel and google analytics to data analysis</p>
+      <p>Figma for design and prototypes, Procreate for wireframes, and Miro for flow mapping, workshops and feedback. Mixpanel and Google Analytics for data analysis. Design QA on every release.</p>
     </div>
   </section>
 
@@ -973,7 +981,7 @@
       </div>
       <div class="stat">
         <div class="n" style="font-size:34px"><em>iOS &amp; Android</em></div>
-        <div class="l">Lead platform usage<br/>— Windows convertibles hold a solid share</div>
+        <div class="l">Most used platforms,<br/>with Windows convertibles close behind</div>
       </div>
     </div>
   </section>
@@ -993,7 +1001,7 @@
           <img src="img/claimsforce-mobile/discover.png" alt="Research board covering the heuristic evaluation, known issues and user feedback gathered on the existing PWA." style="object-position: center bottom;" />
         </div>
         <h3><em>Discover</em></h3>
-        <p>Ran a heuristic evaluation of the existing PWA and shadowed field adjusters on-site to see the paper form and camera workflow firsthand. Paired that with user feedback collection — surveys, interviews, data analysis and benchmarking — to map every moment of friction between visit and write-up.</p>
+        <p>Ran a heuristic evaluation of the existing PWA and shadowed field adjusters on-site to see the paper form and camera workflow firsthand. We also ran surveys and interviews, looked at usage data and checked competitors, and mapped where things went wrong between the visit and the write-up.</p>
       </div>
 
       <div class="phase">
@@ -1002,7 +1010,7 @@
           <img src="img/claimsforce-mobile/define.png" alt="Decision board weighing a Native App against continuing to improve the existing PWA, with feature lists and pros/cons for each." />
         </div>
         <h3><em>Define</em></h3>
-        <p>A defining moment: keep improving the existing PWA, or invest in a heavier-lift Native App. We defined offline capabilities from user feedback, refocused the UX around consistency and mobile-first use, and brought over missing web features — forms, claim editing, task lists — plus new capabilities like signatures and notifications, with performance and offline reliability throughout.</p>
+        <p>The big decision was whether to keep improving the PWA or build a native app. Based on user feedback we defined what had to work offline, made the UX consistent and mobile-first, and brought over the web features that were missing (forms, claim editing, task lists). We also added signatures and notifications.</p>
       </div>
 
       <div class="phase">
@@ -1011,7 +1019,7 @@
           <img src="img/claimsforce-mobile/design-validate.png" alt="Connected mobile screens showing the map, claims list and claim detail flows designed for the app." />
         </div>
         <h3><em>Design</em> &amp; <em>Validate</em></h3>
-        <p>Designed for every device in the field — phone, tablet and Windows convertible — with portrait layouts for iOS/Android phones and tablets, and landscape layouts for tablets and convertibles. Every flow needed its own offline-mode version, mapped screen by screen. All flows shipped in one month, backed by a weekly sync with engineering to catch feasibility issues early and ongoing design QA as releases went out — plus a new Design System for Mobile to keep it consistent going forward.</p>
+        <p>Adjusters use phones, tablets and Windows convertibles, so we designed portrait layouts for phones and tablets and landscape layouts for tablets and convertibles. Every flow also needed an offline version, mapped screen by screen. All flows shipped in one month, with a weekly sync with engineering to catch feasibility issues early and design QA on each release. I also started a mobile design system to keep things consistent.</p>
       </div>
 
     </div>
@@ -1086,22 +1094,22 @@
       <div class="lesson" data-num="01">
         <div class="num">Lesson 01</div>
         <h3><em>Offline</em> is the default, not the edge case.</h3>
-        <p>Basements, rural sites, storm-damaged areas — connectivity is the exception in this job, not the rule. Designing offline-first was top priority.</p>
+        <p>Adjusters work in basements, rural sites and storm-damaged areas where signal is often bad, so offline support came first.</p>
       </div>
       <div class="lesson" data-num="02">
         <div class="num">Lesson 02</div>
         <h3>User's <em>constraints</em> are everything.</h3>
-        <p>Field conditions aren't office conditions. Bigger touch targets, higher contrast, and fewer steps mattered more than visual polish.</p>
+        <p>People use the app outdoors and on the move. Bigger touch targets, higher contrast and fewer steps mattered more than visual polish.</p>
       </div>
       <div class="lesson" data-num="03">
         <div class="num">Lesson 03</div>
         <h3><em>Trust</em> the sync state.</h3>
-        <p>Adjusters needed to know, at a glance, whether their work was safely saved. An honest, always-visible sync indicator did more for adoption than any feature.</p>
+        <p>Adjusters needed to see at a glance whether their work was saved. A clear sync indicator that is always visible helped adoption more than any new feature.</p>
       </div>
       <div class="lesson" data-num="04">
         <div class="num">Lesson 04</div>
         <h3>Shadow the <em>real</em> job.</h3>
-        <p>Ride-alongs surfaced friction no interview would have — the answers were in the truck, on the roof, and in the parking lot, not at a desk.</p>
+        <p>Going on site visits with adjusters showed problems that never came up in interviews.</p>
       </div>
     </div>
   </section>
@@ -1110,15 +1118,15 @@
   <section class="reflection">
     <div class="kicker">— 07 · Reflection</div>
     <blockquote>
-The hardest part wasn't PWA vs. Native — it was admitting adjusters had already stopped trusting the mobile experience. <em>You don't win back trust with features — you win it back one reliable interaction at a time.</em>
+The hardest part was not choosing between PWA and native. It was accepting that adjusters had already stopped trusting the mobile app. <em>Getting that trust back took reliability more than new features.</em>
     </blockquote>
   </section>
 
   <!-- NEXT PROJECT -->
   <section class="next-project">
-    <a href="project-claimsforce.html">
+    <a href="project-monese.html">
       <span class="pretitle">Next project — 02 / 07</span>
-      <h2>AI Claim <em>Intake.</em></h2>
+      <h2>Monese MVP: <em>banking on the web.</em></h2>
       <span class="arrow">→</span>
     </a>
   </section>

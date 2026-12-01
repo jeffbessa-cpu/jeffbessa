@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V51QG2EE6E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V51QG2EE6E');
+</script>
 <script src="password-gate.js"></script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -679,8 +687,8 @@
   .reflection blockquote {
     font-family: var(--serif);
     font-style: italic;
-    font-size: clamp(32px, 4vw, 56px);
-    line-height: 1.2;
+    font-size: clamp(24px, 2.6vw, 38px);
+    line-height: 1.25;
     letter-spacing: -0.015em;
     color: var(--ink);
     max-width: 960px;
@@ -957,14 +965,14 @@
   <!-- BACK BAR -->
   <div class="back-bar">
     <a href="index.html#work">Back</a>
-    <span>Project · 06 / 07</span>
+    <span>Project · 05 / 07</span>
   </div>
 
   <!-- PROJECT HERO -->
   <section class="project-hero">
     <div class="kicker">User engagement · Mobility · Wunder Mobility · 2022</div>
-    <h1>Mobility Subscription Plans <em>— enabling user engagement.</em></h1>
-    <p class="tagline">Adding a <em>white-label</em> subscription model to a mobility platform — letting one feature scale across operators offering cars, bikes and kick-scooters, without becoming an agency for any of them.</p>
+    <h1>Mobility <em>subscription plans</em>.</h1>
+    <p class="tagline">A <em>white-label</em> subscription feature for a mobility platform. We built it once, and each operator configures it for their cars, bikes or kick-scooters.</p>
 
     <div class="meta-grid">
       <div class="item"><label>Client</label><strong>Wunder Mobility</strong></div>
@@ -990,15 +998,15 @@
   <section class="overview">
     <div class="col">
       <label>The Challenge</label>
-      <p>Multiple clients (mobility operators offering cars, bikes and kick-scooters) had flagged the same request: <em>subscription plans</em>. They saw the business model as a way to boost profitability — but each one wanted it slightly differently.</p>
+      <p>Multiple clients (mobility operators offering cars, bikes and kick-scooters) had flagged the same request: <em>subscription plans</em>. They saw it as a way to make more money, but each one wanted it a bit differently.</p>
     </div>
     <div class="col">
       <label>My Role</label>
-      <p>End-to-end product design on a cross-functional mobile team: discovery sessions, competitor research, prototyping, user testing, validation and Design QA. Related reading: <a href="https://bootcamp.uxdesign.cc/the-challenges-of-designing-a-white-label-product-8398dcad8e85" target="_blank" rel="noopener">my article on white-label design</a>.</p>
+      <p>Product designer on a mobile team with a PO and engineers. I ran discovery sessions and competitor research, prototyped, tested with users and did design QA. Related reading: <a href="https://bootcamp.uxdesign.cc/the-challenges-of-designing-a-white-label-product-8398dcad8e85" target="_blank" rel="noopener">my article on white-label design</a>.</p>
     </div>
     <div class="col">
       <label>Tools &amp; Methods</label>
-      <p>Figma for design and prototypes, our internal Design System for fast iteration, Productboard for use-case mapping and prioritization, moderated user testing with a focused three-task script.</p>
+      <p>Figma for design and prototypes, our internal design system to move faster, Productboard to map use cases and prioritise, and moderated user testing with a three-task script.</p>
     </div>
   </section>
 
@@ -1007,28 +1015,28 @@
     <div class="section-head">
       <span class="label">03 — What Shipped (MVP)</span>
       <span class="rule"></span>
-      <span>Four configurable capabilities, one shared surface</span>
+      <span>What operators can configure</span>
     </div>
     <div class="shipped-grid">
       <div class="item">
         <div class="num">Feature 01</div>
         <h3><em>Configurable</em> plan list.</h3>
-        <p>End-users see a list of subscriptions configured by each operator — same surface, different content. Operators set the plans up in the backend; end-users see them in their app.</p>
+        <p>End users see a list of plans set up by their operator. The screen is the same for every operator, only the content changes. Operators set the plans up in the backend; end-users see them in their app.</p>
       </div>
       <div class="item">
         <div class="num">Feature 02</div>
         <h3>Credits &amp; <em>discounts</em>.</h3>
-        <p>Each plan can include monthly riding credits and ride discounts as perks. The plan card shows both clearly, so end-users understand value at a glance.</p>
+        <p>Each plan can include monthly riding credits and ride discounts as perks. The plan card shows both, so users can quickly see what they get.</p>
       </div>
       <div class="item">
         <div class="num">Feature 03</div>
         <h3><em>Refill</em> or stack.</h3>
-        <p>Operators choose whether credits refill monthly (unused credits expire) or stack (carry-over). One toggle in the backend, two distinct behaviours in the app.</p>
+        <p>Operators choose whether credits refill monthly (unused credits expire) or stack (carry-over). It's one setting in the backend.</p>
       </div>
       <div class="item">
         <div class="num">Feature 04</div>
         <h3>Operator-owned <em>copy</em>.</h3>
-        <p>Every plan title, short description and long description is configurable per operator. The frontend hides empty fields automatically so the layout never breaks.</p>
+        <p>Every plan title, short description and long description is configurable per operator. Empty fields are hidden automatically, so the layout doesn't break.</p>
       </div>
     </div>
   </section>
@@ -1051,7 +1059,7 @@
           <img class="media-img" src="img/wm-subscription/2I5i1FpMN3xG2zureHPicz93DEc.png" alt="Competitor analysis board grouping mobility apps by vehicle type." onerror="this.style.display='none'" />
         </div>
         <h3><em>Discover</em></h3>
-        <p>Studied how MILES, Donkey Republic, Voi, Lime, Tier, Bird and others structured their subscription offers. Key insight: across vehicle types, plan benefits look almost identical — credits, discounts, fee waivers — even when the brands feel worlds apart.</p>
+        <p>Studied how MILES, Donkey Republic, Voi, Lime, Tier, Bird and others structured their subscription offers. What we found: plan benefits were almost the same across vehicle types (credits, discounts, fee waivers), even when the brands looked very different.</p>
       </div>
 
       <div class="phase">
@@ -1063,7 +1071,7 @@
           <img class="media-img" src="img/wm-subscription/x9B3h18vpJDAzhda13qhRxxueZc.png" alt="Productboard flow diagram mapping use cases against frontend and backend requirements." onerror="this.style.display='none'" />
         </div>
         <h3><em>Define</em></h3>
-        <p>Sat with clients to validate assumptions, then paired with the PO and engineers to scope an MVP that fit the technical constraints. Postponed nice-to-haves (free unlocks, fee discounts) so the first version could ship across all operators without becoming a per-client agency build.</p>
+        <p>We checked our assumptions with clients, then worked with the PO and engineers on an MVP that fit the technical limits. We left nice-to-haves (free unlocks, fee discounts) for later, so the first version could ship for all operators without custom work for each one.</p>
       </div>
 
       <div class="phase">
@@ -1075,7 +1083,7 @@
           <img class="media-img" src="img/wm-subscription/GQ7lJ37h6tPVy1nt9ikXqusJKso.png" alt="Annotated flow board showing all subscription states from empty to error." onerror="this.style.display='none'" />
         </div>
         <h3><em>Design</em> &amp; Test</h3>
-        <p>Prototyped fast on top of our Design System and ran moderated tests with a tight three-task script: subscribe, replace, cancel. Testing surfaced minor copy and confirmation refinements; the core flow held up. Followed development through Design QA.</p>
+        <p>I prototyped with our design system and ran moderated tests on three tasks: subscribe, replace and cancel. We only had to fix some copy and confirmation steps; the main flow worked. I followed development through design QA.</p>
       </div>
 
     </div>
@@ -1146,28 +1154,28 @@
     <div class="section-head">
       <span class="label">06 — Lessons Learned</span>
       <span class="rule"></span>
-      <span>Four takeaways from shipping a white-label feature</span>
+      <span>What I learned from this project</span>
     </div>
     <div class="grid">
       <div class="lesson" data-num="01">
         <div class="num">Lesson 01</div>
-        <h3>Design for the <em>common</em>, not the custom.</h3>
-        <p>In a white-label product, the trap is building for one excited client. The real job is finding the pattern that ten clients can all configure — and saying no to the rest, kindly but firmly.</p>
+        <h3>Design for what <em>most clients</em> need.</h3>
+        <p>In a white-label product it's easy to build for the one client who pushes hardest. The work is finding what all clients can configure, and saying no politely to the rest.</p>
       </div>
       <div class="lesson" data-num="02">
         <div class="num">Lesson 02</div>
-        <h3>A <em>Design System</em> is a multiplier.</h3>
-        <p>Going from "let's prototype" to "ready for testing" took days, not weeks. The system did the heavy lifting so I could spend time on the parts that were actually new — credit logic, plan switching, edge states.</p>
+        <h3>The <em>design system</em> saved time.</h3>
+        <p>Going from first prototype to ready for testing took days instead of weeks. That left time for the parts that were new: credit logic, switching plans and edge cases.</p>
       </div>
       <div class="lesson" data-num="03">
         <div class="num">Lesson 03</div>
-        <h3>Three tasks, <em>three insights</em>.</h3>
-        <p>Tightly scoped testing — subscribe, replace, cancel — surfaced exactly the kind of friction we needed to fix. A broader script would have collected noise we couldn't act on inside the MVP scope.</p>
+        <h3>Keep tests <em>focused</em>.</h3>
+        <p>Testing only subscribe, replace and cancel showed us what to fix. A longer script would have found issues we couldn't fix within the MVP anyway.</p>
       </div>
       <div class="lesson" data-num="04">
         <div class="num">Lesson 04</div>
         <h3>Pair with PO &amp; engineers <em>early</em>.</h3>
-        <p>Scoping the MVP with engineering already in the room meant we cut "free unlocks" and "fee discounts" before they hit Figma. Less rework, less heartbreak, faster path to ship.</p>
+        <p>Because engineers were part of the scoping, we dropped "free unlocks" and "fee discounts" before designing them. That meant less rework and a faster release.</p>
       </div>
     </div>
   </section>
@@ -1176,15 +1184,15 @@
   <section class="reflection">
     <div class="kicker">— 07 · Reflection</div>
     <blockquote>
-      When you build white-label, your most important user isn't the end-user — it's the <em>operator who will configure the feature for thousands of end-users.</em> Every choice has to make sense at both layers, or it makes sense at neither.
+      In a white-label product you design for two users: the people riding, and the <em>operator who configures the feature for thousands of them.</em> Every decision has to work for both.
     </blockquote>
   </section>
 
   <!-- NEXT PROJECT -->
   <section class="next-project">
-    <a href="project-remote-assessment.html">
-      <span class="pretitle">Next project — 07 / 07</span>
-      <h2>Damage Remote <em>Assessment.</em></h2>
+    <a href="project-claimsforce.html">
+      <span class="pretitle">Next project — 06 / 07</span>
+      <h2>AI Claim <em>Intake.</em></h2>
       <span class="arrow">→</span>
     </a>
   </section>

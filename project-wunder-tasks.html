@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V51QG2EE6E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V51QG2EE6E');
+</script>
 <script src="password-gate.js"></script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -704,8 +712,8 @@
   .reflection blockquote {
     font-family: var(--serif);
     font-style: italic;
-    font-size: clamp(32px, 4vw, 56px);
-    line-height: 1.2;
+    font-size: clamp(24px, 2.6vw, 38px);
+    line-height: 1.25;
     letter-spacing: -0.015em;
     color: var(--ink);
     max-width: 960px;
@@ -984,14 +992,14 @@
   <!-- BACK BAR -->
   <div class="back-bar">
     <a href="index.html#work">Back</a>
-    <span>Project · 04 / 07</span>
+    <span>Project · 03 / 07</span>
   </div>
 
   <!-- PROJECT HERO -->
   <section class="project-hero">
     <div class="kicker">B2B2C · Mobility · Wunder Mobility · 2023</div>
     <h1>Fleet <em>operations management</em> revamped.</h1>
-    <p class="tagline">Rebuilding a long-ignored back-end feature into a <em>map-first</em> tool fleet managers and street operators actually wanted to use — and watching adoption climb from "rarely" to <em>72%</em>.</p>
+    <p class="tagline">A back-office feature almost nobody used, rebuilt around the <em>map</em> for fleet managers and street operators. Usage went from "rarely" to <em>72%</em> of clients.</p>
 
     <div class="meta-grid">
       <div class="item"><label>Client</label><strong>Wunder Mobility</strong></div>
@@ -1017,15 +1025,15 @@
   <section class="overview">
     <div class="col">
       <label>The Challenge</label>
-      <p>Wunder's back-end fleet management — assigning repairs, refuelling, pickups to street operators — had existed for years but was <em>rarely used</em>. Two reasons: it wasn't easily accessible from where work actually happened, and the assignment / update / overview flow wasn't user-friendly.</p>
+      <p>Wunder's back-office fleet management, used to assign repairs, refuelling and pickups to street operators, had existed for years but was <em>rarely used</em>. It was hard to reach from where the work happened, and assigning, updating and reviewing tasks was clunky.</p>
     </div>
     <div class="col">
       <label>My Role</label>
-      <p>End-to-end product design. Audited the old system, interviewed clients, mapped journeys for two personas (<em>Fleet Manager</em> and <em>Street Operator</em>), ideated with how-might-we framing, prototyped, tested, shipped, and followed through Design QA.</p>
+      <p>Product designer from start to finish. I audited the old system, interviewed clients, mapped the journeys of two personas (<em>Fleet Manager</em> and <em>Street Operator</em>), ran how-might-we sessions, prototyped, tested and did design QA until release.</p>
     </div>
     <div class="col">
       <label>Tools &amp; Methods</label>
-      <p>Figma for design and prototypes. Miro for Who/What/Why/Where, journey mapping, and how-might-we workshops. Our internal Design System for fast iteration. Productboard for opportunity sizing and prioritisation.</p>
+      <p>Figma for design and prototypes. Miro for Who/What/Why/Where, journey mapping and how-might-we workshops. Our internal design system to move faster. Productboard to size and prioritise opportunities.</p>
     </div>
   </section>
 
@@ -1061,28 +1069,28 @@
     <div class="section-head">
       <span class="label">04 — What Shipped</span>
       <span class="rule"></span>
-      <span>Four shifts, one connected experience</span>
+      <span>The four main changes</span>
     </div>
     <div class="shipped-grid">
       <div class="item">
         <div class="num">Pillar 01</div>
         <h3>Tasks on the <em>Operations Map</em>.</h3>
-        <p>Task management moved from a buried back-end screen to the side panel of the vehicle it concerns. Create, assign and update tasks without ever leaving the map.</p>
+        <p>Task management moved from a buried back-end screen to the side panel of the vehicle it concerns. You can create, assign and update tasks without leaving the map.</p>
       </div>
       <div class="item">
         <div class="num">Pillar 02</div>
         <h3><em>Hardware</em> actions &amp; IoT info.</h3>
-        <p>Lock, unlock, honk, open the tailbox, see battery and last-known location — every hardware action and IoT data point sits next to the relevant task.</p>
+        <p>Lock, unlock, honk, open the tailbox, and check battery and last known location, all next to the related task.</p>
       </div>
       <div class="item">
         <div class="num">Pillar 03</div>
         <h3>Inline <em>notes</em>.</h3>
-        <p>Multiple notes per vehicle, timestamped and authored, replacing the spreadsheets and WhatsApp messages clients were using to track context outside the system.</p>
+        <p>Several notes per vehicle, each with author and time. They replaced the spreadsheets and WhatsApp messages clients had been using outside the system.</p>
       </div>
       <div class="item">
         <div class="num">Pillar 04</div>
         <h3><em>Mobile-friendly</em> for the street.</h3>
-        <p>A dedicated mobile-web surface for street operators — task list, new-task form, hardware actions, notes — so the people doing the work could finally work from their phones.</p>
+        <p>A mobile web version for street operators with the task list, new task form, hardware actions and notes, so they could work from their phones.</p>
       </div>
     </div>
   </section>
@@ -1105,7 +1113,7 @@
           <img class="media-img" src="img/wm-taskmanagement/3GShiAUkC8UySfR60DJXNXznxa4.png" alt="Miro board with Who, What, Why, Where, How and Where-in-journey columns and sticky notes." onerror="this.style.display='none'" />
         </div>
         <h3><em>Research</em></h3>
-        <p>Audited the old system end-to-end and applied a <em>Who · What · Why · Where</em> investigation to surface user, task, purpose and context. Followed with interviews — adoption rate, usage patterns, workarounds clients had built in Excel, Trello and WhatsApp.</p>
+        <p>Audited the old system end-to-end and applied a <em>Who · What · Why · Where</em> analysis to understand users, tasks, goals and context. Then we interviewed clients about adoption, how they used the tool, and the workarounds they had built in Excel, Trello and WhatsApp.</p>
       </div>
 
       <div class="phase">
@@ -1117,7 +1125,7 @@
           <img class="media-img" src="img/wm-taskmanagement/HhCp9RzZRnHTtXomYQMX28XgV7M.png" alt="Customer journey map for the Street Operator & Fleet Manager personas with day preparation and daily activities." onerror="this.style.display='none'" />
         </div>
         <h3><em>Map</em> the personas</h3>
-        <p>Built journey maps for the two primary personas — the <em>Fleet Manager</em> overseeing the operation from a desk, and the <em>Street Operator</em> doing the work on the road. Same data, very different needs and channels.</p>
+        <p>We made journey maps for the two main personas: the <em>Fleet Manager</em>, who runs the operation from a desk, and the <em>Street Operator</em>, who does the work on the road. They use the same data in very different ways.</p>
       </div>
 
       <div class="phase">
@@ -1129,7 +1137,7 @@
           <img class="media-img" src="img/wm-taskmanagement/hmw.png" alt="How Might We board with six green sticky notes framing the design challenge." onerror="this.style.display='none'" />
         </div>
         <h3><em>Ideate</em> &amp; hypothesise</h3>
-        <p>Reframed insights as how-might-we questions and ran them against possible solutions. Settled the hypothesis: <em>move task management to the map</em>, make it mobile-friendly, embed hardware actions and notes inline.</p>
+        <p>We turned the insights into how-might-we questions and compared possible solutions. Our hypothesis: <em>move task management to the map</em>, make it mobile-friendly, embed hardware actions and notes inline.</p>
       </div>
 
     </div>
@@ -1199,28 +1207,28 @@
     <div class="section-head">
       <span class="label">07 — Lessons Learned</span>
       <span class="rule"></span>
-      <span>Four takeaways from rescuing a long-ignored feature</span>
+      <span>What I learned from this project</span>
     </div>
     <div class="grid">
       <div class="lesson" data-num="01">
         <div class="num">Lesson 01</div>
-        <h3><em>Accessibility</em> is the first feature.</h3>
-        <p>The old task management was good enough — it just lived two clicks away from where the work happened. Moving it next to the vehicle on the operations map did more for adoption than any new functionality could have.</p>
+        <h3>Put it <em>where the work happens</em>.</h3>
+        <p>The old task management worked, but it was two clicks away from where people worked. Moving it next to the vehicle on the map helped adoption more than new features would have.</p>
       </div>
       <div class="lesson" data-num="02">
         <div class="num">Lesson 02</div>
         <h3>One screen, <em>two personas</em>.</h3>
-        <p>The fleet manager and street operator wanted to see the same data, just framed differently. Journey-mapping both surfaced the shared core — and let us avoid building two separate products.</p>
+        <p>Fleet managers and street operators needed the same data, shown in different ways. Mapping both journeys showed what they had in common, so we didn't build two separate products.</p>
       </div>
       <div class="lesson" data-num="03">
         <div class="num">Lesson 03</div>
-        <h3>Tight scripts, <em>sharp learnings</em>.</h3>
-        <p>User testing on exactly three tasks — create a task from the map, fire a hardware action, write a note — surfaced precisely the friction we needed to act on. A broader script would have collected noise.</p>
+        <h3>Test <em>a few tasks</em> well.</h3>
+        <p>We tested only three tasks: create a task from the map, trigger a hardware action and write a note. That showed us exactly what to fix. A longer script would have given us more noise.</p>
       </div>
       <div class="lesson" data-num="04">
         <div class="num">Lesson 04</div>
-        <h3>If it's not <em>mobile</em>, it doesn't exist.</h3>
-        <p>Street operators were ignoring the feature partly because they were on their phones, not at desks. Shipping a mobile-web surface unlocked the persona who was supposed to be the heaviest user all along.</p>
+        <h3>Street operators needed <em>mobile</em>.</h3>
+        <p>Street operators ignored the feature partly because they work on their phones, not at a desk. The mobile web version finally reached the people who were supposed to use it most.</p>
       </div>
     </div>
   </section>
@@ -1229,14 +1237,14 @@
   <section class="reflection">
     <div class="kicker">— 08 · Reflection</div>
     <blockquote>
-      The old task management lived two clicks from where the work happened. The new one lives <em>next to the vehicle on the map.</em> Same data, same flows — moved exactly one screen. That's all it took for adoption to climb from "rarely" to <em>seventy-two percent</em>.
+      The old task management was two clicks away from where the work happened. The new one sits <em>next to the vehicle on the map.</em> Same data and mostly the same flows, just in a better place, and usage went from "rarely" to <em>72% of clients</em>.
     </blockquote>
   </section>
 
   <!-- NEXT PROJECT -->
   <section class="next-project">
     <a href="project-monese-improvements.html">
-      <span class="pretitle">Next project — 05 / 07</span>
+      <span class="pretitle">Next project — 04 / 07</span>
       <h2>Monese MVP webapp <em>improvements</em></h2>
       <span class="arrow">→</span>
     </a>

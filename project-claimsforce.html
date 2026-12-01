@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V51QG2EE6E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V51QG2EE6E');
+</script>
 <script src="password-gate.js"></script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -620,8 +628,8 @@
   .reflection blockquote {
     font-family: var(--serif);
     font-style: italic;
-    font-size: clamp(32px, 4vw, 56px);
-    line-height: 1.2;
+    font-size: clamp(24px, 2.6vw, 38px);
+    line-height: 1.25;
     letter-spacing: -0.015em;
     color: var(--ink);
     max-width: 940px;
@@ -905,14 +913,14 @@
   <!-- BACK BAR -->
   <div class="back-bar">
     <a href="index.html#work">Back</a>
-    <span>Project · 02 / 07</span>
+    <span>Project · 06 / 07</span>
   </div>
 
   <!-- PROJECT HERO -->
   <section class="project-hero">
     <div class="kicker">AI Project · Insurance · Claimsforce · 2024</div>
     <h1> <em>AI Claim</em> Intake.</h1>
-    <p class="tagline">Teaching an AI to read insurance documents the way our backoffice users do — and shrinking the average claim entry from <em>15 minutes</em> to under <em>5</em>.</p>
+    <p class="tagline">Using AI to read insurance documents and draft claims, which cut the average claim entry from <em>15 minutes</em> to under <em>5</em>.</p>
 
     <div class="meta-grid">
       <div class="item"><label>Company</label><strong>Claimsforce</strong></div>
@@ -935,15 +943,15 @@
   <section class="overview">
     <div class="col">
       <label>The Challenge</label>
-      <p>Backoffice users at our insurance clients spent <em>15+ minutes</em> copying data from policy documents into our software, claim by claim. During <em>accumulation</em> events — a storm damaging an entire neighborhood — hundreds of claims could pile up overnight.</p>
+      <p>Backoffice users at our insurance clients spent <em>15+ minutes</em> copying data from policy documents into our software, claim by claim. During <em>accumulation</em> events, like a storm hitting a whole neighborhood, hundreds of claims could pile up overnight.</p>
     </div>
     <div class="col">
       <label>My Role</label>
-      <p>End-to-end product design. User research, flows, UI iterations, prototypes and moderated tests. Worked with a PM and engineers and led the design of both the <em>visible</em> interface and the <em>invisible</em> logic behind it.</p>
+      <p>Product designer from research to release: user research, flows, UI, prototypes and moderated tests. I worked with a PM and engineers and designed both the <em>visible</em> interface and the <em>background</em> logic behind it.</p>
     </div>
     <div class="col">
       <label>Tools &amp; Methods</label>
-      <p>Figma for design and prototypes. Miro for flow mapping and brainstorms. Benchmark the existing manual process through user interviews.</p>
+      <p>Figma for design and prototypes. Miro for flow mapping and brainstorms. User interviews to understand the manual process we were replacing.</p>
     </div>
   </section>
 
@@ -989,7 +997,7 @@
           <img src="img/claim-intake/dXU2n98vAH3xgN5pE0nEGOImhU.png?scale-down-to=1024" alt="Sticky-note board listing functionality requirements for the AI feature." />
         </div>
         <h3><em>Discover</em></h3>
-        <p>Mapped the data the AI would need to read — Insurer, ID, Address, Type of Damage, Policyholder name, and a dozen more. Audited the existing flow in Figma and Mixpanel to find every manual touchpoint worth automating.</p>
+        <p>We listed the data the AI had to read, such as insurer, ID, address, type of damage, policyholder name and about a dozen more. Then we reviewed the current flow in Figma and Mixpanel to find the manual steps worth automating.</p>
       </div>
 
       <div class="phase">
@@ -998,7 +1006,7 @@
           <img src="img/claim-intake/8sDNjgT05kExVBO6ExVg6DBkCdM.png?scale-down-to=1024" alt="System flow diagram showing what's invisible to users (logic) versus what's visible (interactive interface)." />
         </div>
         <h3><em>Define</em></h3>
-        <p>Drew the user flow with one rule on top: most of the AI work should be invisible. The user only meets the interactive surface when there's a draft to review. Everything else — extraction, matching, drafting — happens silently in the background.</p>
+        <p>We designed the flow with one main rule: most of the AI work should happen in the background. Users only see something when there is a draft to review. Extracting, matching and drafting all happen without them.</p>
       </div>
 
       <div class="phase">
@@ -1007,7 +1015,7 @@
           <img src="img/claim-intake/XTQtjLaKfrgFhfRwM0JQjO6kSM.png?scale-down-to=1024" alt="Figma board with multiple screen iterations connected by arrows." />
         </div>
         <h3><em>Design</em> &amp; <em>Validate</em></h3>
-        <p>Sketched the visible interface, iterated with the team, then booked moderated calls. Tested Figma prototypes with real backoffice users, refined the draft-review pattern, and partnered with the AI team on confidence indicators for edge cases.</p>
+        <p>I sketched the interface, iterated with the team and tested Figma prototypes with back-office users in moderated calls. We improved the draft review screen and worked with the AI team on confidence indicators for unclear cases.</p>
       </div>
 
     </div>
@@ -1061,23 +1069,23 @@
     <div class="grid">
       <div class="lesson" data-num="01">
         <div class="num">Lesson 01</div>
-        <h3><em>Prompts</em> are everything.</h3>
-        <p>Without a comprehensive prompt, the AI's output drifts. We spent more time refining the prompt than tuning the model — and it was the right ratio.</p>
+        <h3>The <em>prompt</em> matters most.</h3>
+        <p>Without a detailed prompt, the results got worse. We spent more time on the prompt than on tuning the model, and that was the right call.</p>
       </div>
       <div class="lesson" data-num="02">
         <div class="num">Lesson 02</div>
         <h3>The <em>stack</em> matters.</h3>
-        <p>Different AI stacks yield different results, even on top of the same foundation model. Test multiple approaches before committing — the gap between options is wider than it looks on a vendor page.</p>
+        <p>Different AI setups gave different results, even with the same base model. It's worth testing a few before choosing one. The differences were bigger than vendors suggest.</p>
       </div>
       <div class="lesson" data-num="03">
         <div class="num">Lesson 03</div>
         <h3><em>Trust</em> is local.</h3>
-        <p>In Germany, much of insurance bureaucracy still arrives by paper and stamp. We designed for skeptics: AI suggestions are always drafts, never decisions, and every approval is an explicit user act.</p>
+        <p>In Germany a lot of insurance paperwork still comes on paper with a stamp, and many users are skeptical. So the AI only creates drafts, and a person always has to approve them.</p>
       </div>
       <div class="lesson" data-num="04">
         <div class="num">Lesson 04</div>
-        <h3><em>Invisible</em> is intentional.</h3>
-        <p>Most of the feature operates in the background — extracting, matching, drafting. The user only meets the interactive surface when there's a draft to review. Less surface means less to distrust.</p>
+        <h3>Show <em>less</em> on purpose.</h3>
+        <p>Most of the feature runs in the background. Users only see it when a draft is ready to review. The less there is on screen, the less there is to distrust.</p>
       </div>
     </div>
   </section>
@@ -1086,15 +1094,15 @@
   <section class="reflection">
     <div class="kicker">— 07 · Reflection</div>
     <blockquote>
-      The hardest part wasn't teaching the AI to <em>read documents.</em> It was earning users' trust — choosing what stays invisible, what asks for confirmation, and what users see only once. <em>Automation only feels like help when it doesn't feel like surveillance.</em>
+      Getting the AI to <em>read documents</em> was not the hardest part. Earning users' trust was: deciding what runs in the background, what needs confirmation and what users see. <em>People accept automation when they stay in control.</em>
     </blockquote>
   </section>
 
   <!-- NEXT PROJECT -->
   <section class="next-project">
-    <a href="project-monese.html">
-      <span class="pretitle">Next project — 03 / 07</span>
-      <h2>Monese MVP <em>— Banking on the web.</em></h2>
+    <a href="project-picpay.html">
+      <span class="pretitle">Next project — 07 / 07</span>
+      <h2>PicPay <em>design principles</em> &amp; design system.</h2>
       <span class="arrow">→</span>
     </a>
   </section>

@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V51QG2EE6E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V51QG2EE6E');
+</script>
 <script src="password-gate.js"></script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -674,8 +682,8 @@
   .reflection blockquote {
     font-family: var(--serif);
     font-style: italic;
-    font-size: clamp(32px, 4vw, 56px);
-    line-height: 1.2;
+    font-size: clamp(24px, 2.6vw, 38px);
+    line-height: 1.25;
     letter-spacing: -0.015em;
     color: var(--ink);
     max-width: 960px;
@@ -952,14 +960,14 @@
   <!-- BACK BAR -->
   <div class="back-bar">
     <a href="index.html#work">Back</a>
-    <span>Feature · 05 / 07</span>
+    <span>Feature · 04 / 07</span>
   </div>
 
   <!-- PROJECT HERO -->
   <section class="project-hero">
     <div class="kicker">Feature Iterations · Fintech · Monese · 2020</div>
     <h1>Monese <em>MVP</em> webapp <em>improvements</em> </h1>
-    <p class="tagline">With MVP released on January 2020, iterations followed up based on user feedback: adding a <em>visualised</em> balance, friction-free transaction details, the first real navigation, and full <em>cards controls.</em></p>
+    <p class="tagline">After the MVP launched in January 2020, we kept improving it based on user feedback: a <em>visual</em> balance, easier transaction details, the first real navigation and full <em>card controls.</em></p>
 
     <div class="meta-grid">
       <div class="item"><label>Client</label><strong>Monese</strong></div>
@@ -985,15 +993,15 @@
   <section class="overview">
     <div class="col">
       <label>The Challenge</label>
-      <p>The MVP was live but had rough edges. The aggregated total balance worried us in research (was it confusing?) — interviews said it wasn't, but it could be <em>clearer</em>. Transaction navigation was clunky. And we still had no real menu — fine for the MVP, untenable as soon as we added <em>cards controls.</em></p>
+      <p>The MVP was live but still rough. We worried the combined total balance was confusing. Interviews showed it wasn't, but it could be <em>clearer</em>. Moving between transactions was clunky, and there was no real menu. That was fine for the MVP, but not once we added <em>card controls.</em></p>
     </div>
     <div class="col">
       <label>My Role</label>
-      <p>Continued as the lead product designer on the web team. Drove discovery and user testing for cards controls. Designed Account overview 2.0, transaction details, the first navigation, and the entire cards-control surface. See also the <a href="project-monese.html">MVP case study</a>.</p>
+      <p>I stayed on as lead product designer for the web team. I ran discovery and user testing for card controls, and designed Account overview 2.0, transaction details, the first navigation and all the card control screens. See also the <a href="project-monese.html">MVP case study</a>.</p>
     </div>
     <div class="col">
       <label>Tools &amp; Methods</label>
-      <p>Figma for design and prototypes. Moderated user interviews to validate the total-balance concern. Moderated user testing on cards controls, which surfaced specific pain points around virtual cards and card-status copy.</p>
+      <p>Figma for design and prototypes. Moderated user interviews to validate the total-balance concern. Moderated user testing on card controls, which showed problems with virtual cards and with the card status copy.</p>
     </div>
   </section>
 
@@ -1002,28 +1010,28 @@
     <div class="section-head">
       <span class="label">03 — What Shipped</span>
       <span class="rule"></span>
-      <span>Four feature areas, one cohesive web product</span>
+      <span>The four main changes</span>
     </div>
     <div class="shipped-grid">
       <div class="item">
         <div class="num">Pillar 01</div>
         <h3><em>Account</em> overview 2.0.</h3>
-        <p>Total balance now shows as a donut chart, split by currency and pot. Tabs split Personal, Business and Other accounts. Same data — clearer surface.</p>
+        <p>Total balance now shows as a donut chart, split by currency and pot. Tabs separate Personal, Business and Other accounts. Same data, easier to read.</p>
       </div>
       <div class="item">
         <div class="num">Pillar 02</div>
         <h3><em>Transaction</em> details.</h3>
-        <p>Modal opens on the transaction list with prev/next arrows on either side. Skim through transactions without leaving the page, no back-button gymnastics.</p>
+        <p>Transaction details open in a modal with previous and next arrows, so you can go through transactions without leaving the page or using the back button.</p>
       </div>
       <div class="item">
         <div class="num">Pillar 03</div>
         <h3>Cards <em>controls</em>.</h3>
-        <p>Order or reorder physical cards, create virtual cards, view PIN/CVC and expiry, lock and unlock, cancel or report stolen — all from the browser.</p>
+        <p>Order or reorder physical cards, create virtual cards, view PIN/CVC and expiry, lock and unlock, cancel or report a stolen card, all from the browser.</p>
       </div>
       <div class="item">
         <div class="num">Pillar 04</div>
         <h3>A real <em>navigation</em>.</h3>
-        <p>Cards controls pushed us past the menu-less MVP. Built a quick-access dropdown for cards alongside the Accounts nav — designed to scale as the product grows.</p>
+        <p>Card controls meant the MVP needed a menu. We added a dropdown for cards next to the Accounts navigation, with room to grow as the product added more features.</p>
       </div>
     </div>
   </section>
@@ -1046,7 +1054,7 @@
           <img class="media-img" src="img/monese-improvements/disco.png" alt="Customer interviews validating whether the aggregated total balance was confusing." onerror="this.style.display='none'" />
         </div>
         <h3><em>Listen</em></h3>
-        <p>Interviewed customers about the aggregated total balance. Result: <em>most got it</em> without issue. So we kept the concept and focused on making it more legible rather than removing it.</p>
+        <p>We interviewed customers about the combined total balance. <em>Most understood it</em>, so we kept it and made it easier to read instead of removing it.</p>
       </div>
 
       <div class="phase">
@@ -1058,7 +1066,7 @@
           <img class="media-img" src="img/monese-improvements/donut.jpg" alt="Design exploration across Account overview 2.0, transaction details and cards controls." onerror="this.style.display='none'" />
         </div>
         <h3><em>Design</em></h3>
-        <p>Visualised the total balance as a donut. Reframed transactions as a modal with prev/next arrows. Designed the full cards-control surface and the first dropdown navigation — staged so each could ship on its own.</p>
+        <p>The total balance became a donut chart, and transaction details moved to a modal with previous and next arrows. I designed all the card control screens and the first dropdown navigation, split so each part could ship on its own.</p>
       </div>
 
       <div class="phase">
@@ -1070,7 +1078,7 @@
           <img class="media-img" src="img/monese-improvements/cards.jpg" alt="User testing for the cards controls feature surfacing virtual-card and status confusion." onerror="this.style.display='none'" />
         </div>
         <h3><em>Test</em></h3>
-        <p>Ran moderated testing on the cards-control flow. Surfaced two clear pain points: not enough info about <em>virtual cards</em>, and confusing copy around <em>card status.</em> Both were fixed before ship.</p>
+        <p>We ran moderated tests on the card control flow and found two problems: not enough info about <em>virtual cards</em>, and confusing copy around <em>card status.</em> Both were fixed before ship.</p>
       </div>
 
     </div>
@@ -1183,28 +1191,28 @@
     <div class="section-head">
       <span class="label">06 — Lessons Learned</span>
       <span class="rule"></span>
-      <span>Four takeaways from the v2 cycle</span>
+      <span>What I learned from this project</span>
     </div>
     <div class="grid">
       <div class="lesson" data-num="01">
         <div class="num">Lesson 01</div>
         <h3>Validate before <em>refactoring</em>.</h3>
-        <p>We almost rebuilt total balance. Interviews showed most users got it — so we polished instead. Asking five users a single sharp question saves weeks.</p>
+        <p>We almost rebuilt the total balance. Interviews showed most users understood it, so we only improved it. Asking five users one clear question saved us weeks.</p>
       </div>
       <div class="lesson" data-num="02">
         <div class="num">Lesson 02</div>
-        <h3>Features force <em>systems</em>.</h3>
-        <p>We didn't need a real navigation until cards controls came along — then suddenly we did. New features expose architectural gaps that were tolerable yesterday.</p>
+        <h3>New features need <em>structure</em>.</h3>
+        <p>We didn't need a real navigation until card controls arrived. New features often show gaps in the structure that were fine before.</p>
       </div>
       <div class="lesson" data-num="03">
         <div class="num">Lesson 03</div>
-        <h3>Modals are <em>journeys</em>.</h3>
-        <p>The single biggest win in transactions was adding prev/next arrows to the detail modal. Users come to check one transaction and end up checking five.</p>
+        <h3>Small changes, <em>big effect</em>.</h3>
+        <p>The biggest improvement in transactions was adding previous and next arrows to the details modal. People came to check one transaction and ended up checking several.</p>
       </div>
       <div class="lesson" data-num="04">
         <div class="num">Lesson 04</div>
         <h3>Test the <em>vocabulary</em>.</h3>
-        <p>Cards-control testing failed on copy, not interaction. "Lock" vs "Cancel" vs "Report" needed different framing — and "virtual card" needed an explainer right next to it.</p>
+        <p>In the card control tests, the problems came from the copy, not the interaction. "Lock", "Cancel" and "Report" needed clearer wording, and "virtual card" needed a short explanation next to it.</p>
       </div>
     </div>
   </section>
@@ -1213,15 +1221,15 @@
   <section class="reflection">
     <div class="kicker">— 07 · Reflection</div>
     <blockquote>
-      An MVP earns the right to grow. The v2 cycle wasn't about <em>adding features</em> — it was about turning a useful first version into a product customers chose, not <em>just</em> the one their phone defaulted to.
+      Once the MVP proved useful, it was time to grow it. Version 2 was less about <em>adding features</em> and more about making the web app something customers chose to use, not <em>just</em> a backup for the phone.
     </blockquote>
   </section>
 
   <!-- NEXT PROJECT -->
   <section class="next-project">
     <a href="project-wunder.html">
-      <span class="pretitle">Next project — 06 / 07</span>
-      <h2>Mobility Subscription Plans <em>— enabling user engagement.</em></h2>
+      <span class="pretitle">Next project — 05 / 07</span>
+      <h2>Mobility <em>subscription plans</em>.</h2>
       <span class="arrow">→</span>
     </a>
   </section>
