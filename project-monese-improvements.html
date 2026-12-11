@@ -930,6 +930,36 @@
     footer { grid-template-columns: 1fr; text-align: center; gap: 14px; }
     footer > *:first-child, footer > *:last-child { justify-self: center; text-align: center; }
   }
+  /* ------------ DETAILED PRESENTATION LINK ------------ */
+  .detail-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    width: 100%;
+    margin-top: 48px;
+    padding: 28px 32px;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--serif);
+    font-size: clamp(20px, 2vw, 28px);
+    line-height: 1.2;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  .detail-link em { font-style: italic; color: var(--accent); transition: color 0.3s ease; }
+  .detail-link .go {
+    font-family: var(--mono);
+    font-size: 18px;
+    color: var(--accent);
+    transition: transform 0.3s ease, color 0.3s ease;
+    flex-shrink: 0;
+  }
+  .detail-link:hover { background: var(--accent); color: var(--on-accent); }
+  .detail-link:hover em, .detail-link:hover .go { color: var(--on-accent); }
+  .detail-link:hover .go { transform: translate(3px, -3px); }
+  @media (max-width: 900px) { .detail-link { padding: 22px 20px; margin-top: 32px; } }
 </style>
 </head>
 <body>
@@ -1082,6 +1112,10 @@
       </div>
 
     </div>
+    <a class="detail-link" href="https://claude.ai/artifact/NDzFxujpuyJZoxzQRwJkhV#frame-02" target="_blank" rel="noopener">
+      <span>Click here for a <em>more detailed version</em> of this project presentation</span>
+      <span class="go" aria-hidden="true">↗</span>
+    </a>
   </section>
 
   <!-- FINAL DESIGN -->
